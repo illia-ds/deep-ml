@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:45:24.889Z",
+  "generated_at": "2026-12-13T16:10:20.312Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -141,6 +141,19 @@
       "last_pushed_at": "2026-12-13T15:45:24.713Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:1136": {
+      "kind": "problem",
+      "id": "1136",
+      "title": "Add a Per-Group Average Column with GroupBy Transform",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/1136",
+      "path": "problems/1136-add-a-per-group-average-column-with-groupby-transform",
+      "first_solved_at": "2026-12-13T16:10:20.326Z",
+      "last_pushed_at": "2026-12-13T16:10:20.326Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
