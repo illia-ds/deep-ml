@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**21** solved · 10 problems · 0 labs · 3 math · 8 intuition
+**22** solved · 11 problems · 0 labs · 3 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-13 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
 | [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-13 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-12-13 | [solution](problems/0002-transpose-of-a-matrix) |
+| [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-13 | [solution](problems/0009-matrix-times-matrix) |
 
 ## Math
 
