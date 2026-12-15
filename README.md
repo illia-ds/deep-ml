@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**30** solved · 17 problems · 0 labs · 4 math · 9 intuition
+**31** solved · 18 problems · 0 labs · 4 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Descriptive Statistics Calculator](https://www.deep-ml.com/problems/78) | easy | 2026-12-13 | [solution](problems/0078-descriptive-statistics-calculator) |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-13 | [solution](problems/0083-dot-product-calculator) |
 | [First Look at a Table: Shape, Types, Missing Values and Unique Counts](https://www.deep-ml.com/problems/2319) | easy | 2026-12-13 | [solution](problems/2319-first-look-at-a-table-shape-types-missing-values-and-unique-counts) |
+| [Handle Missing Data in pandas (dropna/fillna)](https://www.deep-ml.com/problems/1128) | easy | 2026-12-15 | [solution](problems/1128-handle-missing-data-in-pandas-dropna-fillna) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-12-13 | [solution](problems/0001-matrix-vector-dot-product) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-13 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
 | [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-13 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
