@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**32** solved · 19 problems · 0 labs · 4 math · 9 intuition
+**33** solved · 20 problems · 0 labs · 4 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -30,6 +30,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Work with Dates: Parse, Take Parts and Measure Gaps](https://www.deep-ml.com/problems/2323) | easy | 2026-12-17 | [solution](problems/2323-work-with-dates-parse-take-parts-and-measure-gaps) |
 | [Filter, Group, and Aggregate a DataFrame (Top-10 by Metric)](https://www.deep-ml.com/problems/1127) | medium | 2026-12-15 | [solution](problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-13 | [solution](problems/0009-matrix-times-matrix) |
+| [Monthly Totals from Daily Rows](https://www.deep-ml.com/problems/2324) | medium | 2026-12-17 | [solution](problems/2324-monthly-totals-from-daily-rows) |
 | [Partitioned Inverse via Schur Complements](https://www.deep-ml.com/problems/1775) | medium | 2026-12-13 | [solution](problems/1775-partitioned-inverse-via-schur-complements) |
 
 ## Math
