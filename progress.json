@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:34:50.155Z",
+  "generated_at": "2026-12-22T22:45:56.683Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -432,6 +432,17 @@
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-12-22T22:34:50.185Z",
       "last_pushed_at": "2026-12-22T22:34:50.185Z"
+    },
+    "math:13": {
+      "kind": "math",
+      "id": "13",
+      "title": "Solving Linear Systems",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/13",
+      "path": "math/0013-solving-linear-systems",
+      "first_solved_at": "2026-12-22T22:45:56.721Z",
+      "last_pushed_at": "2026-12-22T22:45:56.721Z"
     }
   }
 }
